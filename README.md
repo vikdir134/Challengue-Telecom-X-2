@@ -96,7 +96,7 @@ Los factores más asociados al churn según EDA + modelos:
 
 - Importancia de variables (LR / RF)  
   ![Importancia LR](images/importancia_lr.png)  
-  ![Importancia RF](images/importancia_rf.png)
+  ![Importancia RF](images/imagesimportancia_rf.png)
 
 ---
 
